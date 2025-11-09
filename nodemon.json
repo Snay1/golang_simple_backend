@@ -1,0 +1,7 @@
+{
+    "watch": ["**/*.go"],
+    "ignore": ["**/*_test.go"],
+    "ext": "go",
+    "exec": "go run index.go",
+    "delay": "1000"
+}
